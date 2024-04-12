@@ -68,10 +68,11 @@ This section dedicated to what the fish will appear as when in the player's inve
 `durability` is how many uses is on the item.
 
 `lore` is lines of JSON text for the lore of the fish.  
-This will be added in addition to what is defined in https://github.com/Musician101/more-fish/wiki/Rarity.json#Item_Format
+This will be added in addition to what is defined in https://github.com/Musician101/more-fish/wiki/Rarity.json#Item-Format
 
 `enchantments` is a list of enchantments that will be applied to the item.
-Enchantments here will ignore vanilla restrictions. If the item is `minecraft:enchanted_book` it will be properly applied so the book's enchants can be placed on a tool, weapon, or armor.
+Enchantments here will ignore vanilla restrictions. If the item is `minecraft:enchanted_book` it will be properly applied so the book's enchants can be placed on a tool, weapon, or armor.  
+See https://minecraft.wiki/w/Java_Edition_data_values#Enchantments
 
 `unbreakable` is the option to make the item unbreakable.
 
