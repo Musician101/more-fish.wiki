@@ -75,7 +75,7 @@ Gives a fish to a player.
 
 Forces a player to open the Fish Shop.
 
-**Usage:** /mf shop <player>
+**Usage:** /mf shop [\<player>]
 
 **Example:** /mf shop Musician101
 
