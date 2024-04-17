@@ -4,19 +4,19 @@ All commands must start with /morefish, /mf, or /fish.
 
 No permission needs to be set for these commands.
 
-## All Time
-
-Shows the best of all-time rankings for all players.
-
-**Usage:** /mf alltime
-
-**Example:** /mf clear alltime
-
 ## Contraband
 
 Allows players to reclaim non-fish items that ended up in their fish bags.
 
 **Usage:** /mf contraband
+
+## Fishing Logs
+
+Shows the player the fish they have caught.
+
+**Usage:** /mf fishinglogs [\<page>] [\<sort>]
+
+**Example:** /mf fishinglogs 5 length
 
 ## Scoreboard
 
@@ -32,9 +32,15 @@ Opens the Fish Shop.
 
 ## Top
 
-Shows the player's current rank as well as the top competitors' ranks.
+Shows the current rankings for the current competition or all time. Default is current.
 
-**Usage:** /mf top
+**Usage:** /mf top [alltime [\<sort>]|competition]
+
+**Examples:**  
+/mf top  
+/mf top alltime  
+/mf top alltime length  
+/mf top competition
 
 # Admin Commands
 
@@ -44,7 +50,9 @@ morefish.admin or OP needs to be given for these commands.
 
 Clears the records of the current or all-time rankings.
 
-**Usage:** /mf clear [alltime|current]
+**Usage:** /mf clear [alltime|competition] [\<player>]
+
+**Examples:** /mf clear alltime Musician101
 
 ## End
 
