@@ -46,9 +46,15 @@ The minimum amount of players required to start contest.
 
 Time limit of the contest measured in seconds.
 
+`reminder-timings`
+
+The list of amount of time a reminder is broadcast to the players.
+
 `start-time`
 
 The list of time when contest will start automatically.
+
+`start-time` and `reminder-timings` are formatted as HH:mm (H: 0-23, m: 0-59).
 
 `period: 3600`
 
