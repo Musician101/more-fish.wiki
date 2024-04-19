@@ -35,6 +35,22 @@ Currently, to help with backwards compatibility, %rarity_color% needs to be in t
 * %length% - The length of fish
 * %fish% - The name of fish
 
+## Luck of the Sea
+
+The base settings for how the Luck of the Sea functions during a competition.  
+The key should be the level of the enchantment, the value is the chance of getting an additional fish.  
+The higher the enchantment, the more fish the player can get.
+
+```JSON
+{
+  "luck-of-the-sea": {
+    "1": 0.5,
+    "2": 0.1,
+    "3": 0.05
+  }
+}
+```
+
 ## Rarity List
 
 ```JSON
@@ -85,3 +101,5 @@ When this value is true, %fish_with_rarity% variable will return only the fish's
 
 `additional-price` is bonus price to be used for Fish Shop.  
 (Price = (Length × Multiplier) + Additional Price From Rarity + Additional Price From Fish Type)
+
+`luck-of-the-sea` overrides the base settings for the rarity.

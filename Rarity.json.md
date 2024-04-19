@@ -58,6 +58,8 @@ These conditions **do not** override the conditions listed in [Fish.json](https:
 `commands` is the list of commands which will be sent by server when the fish was caught.  
 These commands **do not** override the commands listed in [Fish.json](https://github.com/Musician101/more-fish/wiki/Fish.json)
 
+`luck-of-the-sea` overrides the [rarity](https://github.com/Musician101/more-fish/wiki/Fish.json) settings for the fish.
+
 ***Icon***  
 This section dedicated to what the fish will appear as when in the player's inventory.
 
