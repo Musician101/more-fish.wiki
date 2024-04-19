@@ -26,10 +26,10 @@ The type of this property is similar to a map. Keys infer range of rank numbers,
 contest-prizes: 
   1:
     - "say @p is 1st"
-  2~3:
-    - "say @p is 2nd~3rd"
-  4~:
-    - "say @p is 4th~"
+  2:
+    - "say @p is 2nd"
+  3:
+    - "say @p is 3rd"
 ```
 
 ## Auto-running
