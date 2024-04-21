@@ -3,18 +3,10 @@
 ```JSON
 {
     "item-format": {
-        "display-name": {
-            "text": "%rarity_color%%fish%"
-        },
+        "display-name": "<color:%rarity_color%>%fish%",
         "lore": [
-            {
-                "text": "%length%cm",
-                "color": "gray"
-            },
-            {
-                "text": "Caught by %player%",
-                "color": "gray"
-            }
+          "<gray>%length%cm",
+          "<gray>Caught by %player%"
         ]
     }
 }
