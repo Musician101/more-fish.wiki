@@ -16,9 +16,7 @@
 
 `lore` is lines of JSON text for the lore of the fish.
 
-Refer to https://minecraft.wiki/w/Raw_JSON_text_format
-
-Currently, to help with backwards compatibility, %rarity_color% needs to be in the "text" portion of the JSON.
+Refer to https://docs.advntr.dev/minimessage/index.html
 
 **Variables for both properties:**
 * %player% - The name of the player
