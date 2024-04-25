@@ -83,7 +83,7 @@ Forces a player to open the Fish Shop.
 
 Starts a competition.
 
-**Usage:** /mf start [seconds]
+**Usage:** /mf start [\<seconds>]
 
 ## Suspend
 
