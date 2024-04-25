@@ -14,7 +14,7 @@ Allows players to reclaim non-fish items that ended up in their fish bags.
 
 Shows the player the fish they have caught.
 
-**Usage:** /mf fishinglogs [\<page>] [\<sort>]
+**Usage:** /mf fishinglogs [\<page>[\<sort>]]
 
 **Example:** /mf fishinglogs 5 length
 
