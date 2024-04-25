@@ -50,7 +50,7 @@ morefish.admin or OP needs to be given for these commands.
 
 Clears the records of the current or all-time rankings.
 
-**Usage:** /mf clear [alltime|competition] [\<player>]
+**Usage:** /mf clear [alltime|competition [\<player>]]
 
 **Examples:** /mf clear alltime Musician101
 
