@@ -64,7 +64,7 @@ Ends the current competition.
 
 Gives a fish to a player.
 
-**Usage:** /mf give <player> <fish> [\<length> \[\<amount>]]
+**Usage:** /mf give \<player> \<fish> [\<length> \[\<amount>]]
 
 **Examples:**  
 /mf give Musician101 Trout  
