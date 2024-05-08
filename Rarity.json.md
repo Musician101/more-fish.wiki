@@ -13,9 +13,9 @@ The JSON file containing your fish should have the same name as the rarity of th
         "no-display": true,
         "firework": false,
         "additional-price": 0,
-        "conditions": [
-            "time|night"
-        ],
+        "conditions": {
+          "time": "night"
+        },
         "commands": [
             "whisper @p Quack \\_o<"
         ],
@@ -29,7 +29,8 @@ The JSON file containing your fish should have the same name as the rarity of th
             "durability": 0,
             "enchantments": [
                 "minecraft:silk_touch|1"
-            ]
+            ],
+            "custom-model-data": 0
         }
     }
 }
@@ -81,3 +82,5 @@ See https://minecraft.wiki/w/Java_Edition_data_values#Enchantments
 `skull-id` is only valid for `minecraft:player_head` and is the UUID of a player. 
 
 `skull-texture` is only valid for `minecraft:player_head` and is a Base64 texture value for a custom texture.
+
+`custom-model-data` overrides the model used for the item with one in a Resourcepack.

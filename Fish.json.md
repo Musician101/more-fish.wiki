@@ -57,7 +57,9 @@ The higher the enchantment, the more fish the player can get.
             "firework": false,
             "additional-price": 0.0,
             "commands": [],
-            "conditions": {}
+            "conditions": {},
+            "custom-model-data": 0,
+            "glow": true
         }
     }
 }
@@ -93,3 +95,7 @@ When this value is true, %fish_with_rarity% variable will return only the fish's
 (Price = (Length × Multiplier) + Additional Price From Rarity + Additional Price From Fish Type)
 
 `luck-of-the-sea` overrides the base settings for the rarity.
+
+`custom-model-data` overrides the model used for the item with one in a Resourcepack.
+
+`glow` sets whether the item will glow when fished out of the water.
