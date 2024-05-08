@@ -3,10 +3,10 @@
 ```JSON
 {
     "item-format": {
-        "display-name": "<color:%rarity_color%>%fish%",
+        "display-name": "<rarity_color><fish>",
         "lore": [
-          "<gray>%length%cm",
-          "<gray>Caught by %player%"
+          "<gray><length>cm",
+          "<gray>Caught by <player>"
         ]
     }
 }
@@ -19,11 +19,11 @@
 Refer to https://docs.advntr.dev/minimessage/index.html
 
 **Variables for both properties:**
-* %player% - The name of the player
-* %rarity% - The rarity of fish
-* %rarity_color% - The color of rarity
-* %length% - The length of fish
-* %fish% - The name of fish
+* \<player> - The name of the player
+* \<rarity> - The rarity of fish
+* <rarity_color> - The color of rarity
+* \<length> - The length of fish
+* \<fish> - The name of fish
 
 ## Luck of the Sea
 
